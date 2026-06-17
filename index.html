@@ -1,0 +1,1345 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maharaja Agrasen Global School | Rohini, Delhi</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            navy: '#0B2545',
+                            blue: '#134074',
+                            sky: '#3a86c8',
+                            orange: '#EE6C4D',
+                            green: '#8ac926',
+                            cream: '#EEF4F8',
+                            gold: '#D4AF37'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts & FontAwesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans Devanagari', sans-serif;
+            background-color: #f8fafc;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+        /* Glow animations */
+        @keyframes pulse-gold {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: .85; transform: scale(1.05); }
+        }
+        .animate-pulse-gold {
+            animation: pulse-gold 3s infinite;
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased overflow-x-hidden">
+
+
+<!-- TOP NAV STRIP -->
+<div class="bg-brand-navy text-white py-2 px-4 text-xs md:text-sm border-b border-blue-900 transition-all">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2">
+        <div class="flex flex-wrap justify-center items-center gap-4 text-slate-300">
+            <span><i class="fa-solid fa-phone text-brand-orange mr-2"></i>+91-8448186947, 8448186950</span>
+            <span class="hidden sm:inline">|</span>
+            <span><i class="fa-solid fa-envelope text-brand-orange mr-2"></i>info@magsrohini.edu.in</span>
+            <span class="hidden md:inline">|</span>
+            <span class="hidden md:inline"><i class="fa-solid fa-location-dot text-brand-orange mr-2"></i>Sector 22, Rohini, New Delhi</span>
+        </div>
+        <div class="flex items-center gap-4">
+            <span class="bg-brand-orange text-white px-2 py-0.5 rounded text-[11px] font-bold tracking-wider uppercase animate-pulse">Admissions Open 2026-27</span>
+            <div class="flex gap-3 text-slate-300">
+                <a href="#" class="hover:text-white transition"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- HEADER AND NAVIGATION -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-md transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 py-3 flex justify-between items-center">
+        <!-- Logo Branding -->
+        <a href="#home" onclick="showSection('home')" class="flex items-center gap-3 group">
+            <div class="relative bg-white p-1 rounded-md shadow-sm border border-slate-100">
+                <img src="image_97853d.jpg" alt="MAGS Logo" class="h-16 w-auto object-contain transition-transform group-hover:scale-105" onerror="this.onerror=null; this.src='https://placehold.co/400x160/ffffff/0b2545?text=MAGS+Logo'">
+            </div>
+            <div class="flex flex-col">
+                <span class="text-xl md:text-2xl font-extrabold tracking-tight text-brand-navy leading-none">MAHARAJA AGRASEN</span>
+                <span class="text-md md:text-lg font-bold text-brand-blue tracking-wide leading-tight">GLOBAL SCHOOL</span>
+                <span class="text-[10px] md:text-xs text-brand-orange font-semibold uppercase tracking-widest mt-0.5">Under Aegis of MATES • Sector 22, Rohini</span>
+            </div>
+        </a>
+
+        <!-- Desktop Navigation Menu -->
+        <nav class="hidden lg:flex items-center gap-6 font-semibold text-slate-700 text-sm">
+            <a href="#home" onclick="showSection('home')" class="nav-link py-2 border-b-2 border-transparent hover:border-brand-orange hover:text-brand-blue transition active-nav" id="nav-home">Home</a>
+            <a href="#about" onclick="showSection('about')" class="nav-link py-2 border-b-2 border-transparent hover:border-brand-orange hover:text-brand-blue transition" id="nav-about">About Us</a>
+            <a href="#mates" onclick="showSection('mates')" class="nav-link py-2 border-b-2 border-transparent hover:border-brand-orange hover:text-brand-blue transition" id="nav-mates">MATES Society</a>
+            <a href="#leadership" onclick="showSection('leadership')" class="nav-link py-2 border-b-2 border-transparent hover:border-brand-orange hover:text-brand-blue transition" id="nav-leadership">Leadership</a>
+            <a href="#academics" onclick="showSection('academics')" class="nav-link py-2 border-b-2 border-transparent hover:border-brand-orange hover:text-brand-blue transition" id="nav-academics">Curriculum</a>
+            <a href="#admissions" onclick="showSection('admissions')" class="nav-link py-2 border-b-2 border-transparent hover:border-brand-orange hover:text-brand-blue transition" id="nav-admissions">Admissions</a>
+            <a href="#contact" onclick="showSection('contact')" class="nav-link py-2 border-b-2 border-transparent hover:border-brand-orange hover:text-brand-blue transition" id="nav-contact">Contact Us</a>
+            
+            <a href="#admissions" onclick="showSection('admissions')" class="bg-brand-orange hover:bg-brand-orange/90 text-white font-bold px-5 py-2.5 rounded-full text-xs uppercase tracking-wider shadow-lg shadow-brand-orange/30 transition duration-300">
+                Apply Now <i class="fa-solid fa-paper-plane ml-1"></i>
+            </a>
+        </nav>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-btn" class="lg:hidden text-brand-navy focus:outline-none p-2 rounded-lg hover:bg-slate-100 transition" aria-label="Toggle Menu">
+            <i class="fa-solid fa-bars text-2xl"></i>
+        </button>
+    </div>
+
+    <!-- Mobile Drawer Overlay -->
+    <div id="mobile-drawer" class="hidden lg:hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm transition-opacity">
+        <div class="fixed right-0 top-0 bottom-0 w-80 bg-white shadow-2xl flex flex-col p-6 animate-slide-in">
+            <div class="flex justify-between items-center mb-6">
+                <span class="text-brand-navy font-extrabold text-lg flex items-center gap-2">
+                    <i class="fa-solid fa-graduation-cap text-brand-orange"></i> MAGS Explorer
+                </span>
+                <button id="close-drawer-btn" class="text-slate-500 hover:text-slate-800 p-2 rounded-full hover:bg-slate-100">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+            </div>
+            
+            <nav class="flex flex-col gap-4 font-semibold text-slate-700">
+                <a href="#home" onclick="showSection('home'); toggleDrawer(false);" class="mobile-nav-link py-2.5 border-b border-slate-100 hover:text-brand-orange transition flex justify-between items-center">
+                    <span>Home</span> <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
+                </a>
+                <a href="#about" onclick="showSection('about'); toggleDrawer(false);" class="mobile-nav-link py-2.5 border-b border-slate-100 hover:text-brand-orange transition flex justify-between items-center">
+                    <span>About MAGS</span> <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
+                </a>
+                <a href="#mates" onclick="showSection('mates'); toggleDrawer(false);" class="mobile-nav-link py-2.5 border-b border-slate-100 hover:text-brand-orange transition flex justify-between items-center">
+                    <span>Sponsoring Society (MATES)</span> <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
+                </a>
+                <a href="#leadership" onclick="showSection('leadership'); toggleDrawer(false);" class="mobile-nav-link py-2.5 border-b border-slate-100 hover:text-brand-orange transition flex justify-between items-center">
+                    <span>Leadership</span> <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
+                </a>
+                <a href="#academics" onclick="showSection('academics'); toggleDrawer(false);" class="mobile-nav-link py-2.5 border-b border-slate-100 hover:text-brand-orange transition flex justify-between items-center">
+                    <span>Academics &amp; Curriculum</span> <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
+                </a>
+                <a href="#admissions" onclick="showSection('admissions'); toggleDrawer(false);" class="mobile-nav-link py-2.5 border-b border-slate-100 hover:text-brand-orange transition flex justify-between items-center">
+                    <span>Admissions Hub</span> <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
+                </a>
+                <a href="#contact" onclick="showSection('contact'); toggleDrawer(false);" class="mobile-nav-link py-2.5 border-b border-slate-100 hover:text-brand-orange transition flex justify-between items-center">
+                    <span>Contact Us</span> <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
+                </a>
+            </nav>
+
+            <div class="mt-auto pt-6 border-t border-slate-100">
+                <a href="#admissions" onclick="showSection('admissions'); toggleDrawer(false);" class="w-full block text-center bg-brand-orange hover:bg-brand-orange/90 text-white font-bold py-3 rounded-xl shadow-lg transition">
+                    Inquire Online 2026-27
+                </a>
+                <div class="mt-4 text-center text-xs text-slate-500">
+                    <p class="font-bold">Maharaja Agrasen Global School</p>
+                    <p class="mt-1">Sector 22, Rohini, New Delhi</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- LIVE NEWS AND UPDATES TICKER -->
+<div class="bg-brand-navy border-y border-blue-900 text-white overflow-hidden py-2 flex items-center relative z-20">
+    <div class="bg-brand-orange px-4 py-1 rounded-r-full font-bold text-xs uppercase tracking-wider absolute z-10 flex items-center gap-1.5 shadow-md">
+        <span class="flex h-2 w-2 relative">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-white"></span>
+        </span>
+        <span>Latest Update</span>
+    </div>
+    <div class="w-full flex items-center whitespace-nowrap overflow-hidden pl-40 md:pl-48">
+        <div class="inline-block animate-marquee text-sm font-medium tracking-wide flex gap-12 text-slate-100">
+            <span>🚀 Admissions are officially open for Academic Session 2026-2027! Register today online.</span>
+            <span>🏆 Maharaja Agrasen Global School ranked among Top Budding International-Standard schools in North Delhi.</span>
+            <span>🔬 State-of-the-art STEM Robotics and Innovation Laboratories are now fully functional.</span>
+            <span>📅 Parent-Teacher Interaction for upcoming term is scheduled for Saturday, July 4th, 2026.</span>
+            <span>⭐ MAGS follows a premium global educational layout, keeping up with New Education Policy (NEP) guidelines.</span>
+        </div>
+    </div>
+</div>
+
+<style>
+    @keyframes marquee {
+        0% { transform: translate3d(0, 0, 0); }
+        100% { transform: translate3d(-100%, 0, 0); }
+    }
+    .animate-marquee {
+        animation: marquee 30s linear infinite;
+    }
+    .animate-marquee:hover {
+        animation-play-state: paused;
+    }
+    .active-nav {
+        color: #EE6C4D !important;
+        border-bottom-color: #EE6C4D !important;
+    }
+</style>
+
+
+<!-- MAIN SPA SECTION CONTAINER -->
+<main class="min-h-screen">
+
+    <!-- ==================== 1. HOME SECTION ==================== -->
+    <section id="sec-home" class="spa-section block">
+        <!-- Hero Carousel Section -->
+        <div class="relative h-[450px] md:h-[650px] bg-slate-900 overflow-hidden">
+            <!-- Slides -->
+            <div id="carousel-container" class="relative w-full h-full transition-transform duration-700 ease-in-out">
+                <!-- Slide 1 -->
+                <div class="absolute inset-0 w-full h-full opacity-100 transition-opacity duration-1000 slide-item bg-cover bg-center" style="background-image: linear-gradient(rgba(11,37,69,0.7), rgba(19,64,116,0.5)), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1920');">
+                    <div class="max-w-7xl mx-auto px-4 md:px-8 h-full flex flex-col justify-center text-white relative z-10">
+                        <span class="inline-block self-start bg-brand-orange text-white text-xs font-bold tracking-widest uppercase px-3 py-1 rounded-full mb-4">Nurturing Excellence</span>
+                        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight max-w-4xl">
+                            Empowering Minds, <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-yellow-300">Shaping Global Citizens</span>
+                        </h1>
+                        <p class="mt-4 text-base md:text-xl text-slate-200 max-w-2xl leading-relaxed">
+                            Established by the prestigious MATES, Maharaja Agrasen Global School combines world-class curriculum with strong national values.
+                        </p>
+                        <div class="mt-8 flex flex-wrap gap-4">
+                            <a href="#admissions" onclick="showSection('admissions')" class="bg-brand-orange hover:bg-brand-orange/90 text-white font-bold px-8 py-3.5 rounded-full shadow-lg shadow-brand-orange/30 transition text-sm uppercase tracking-wider">Admissions 2026-27</a>
+                            <a href="#about" onclick="showSection('about')" class="bg-transparent hover:bg-white/10 text-white border-2 border-white/60 font-bold px-8 py-3.5 rounded-full transition text-sm uppercase tracking-wider">Explore Campus</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="absolute inset-0 w-full h-full opacity-0 transition-opacity duration-1000 slide-item bg-cover bg-center" style="background-image: linear-gradient(rgba(11,37,69,0.75), rgba(19,64,116,0.55)), url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=1920');">
+                    <div class="max-w-7xl mx-auto px-4 md:px-8 h-full flex flex-col justify-center text-white relative z-10">
+                        <span class="inline-block self-start bg-brand-green text-white text-xs font-bold tracking-widest uppercase px-3 py-1 rounded-full mb-4">Empowering Pedagogy</span>
+                        <h2 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight max-w-4xl">
+                            Where Innovation Meets <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-lime-400 to-green-300">Holistic Tradition</span>
+                        </h2>
+                        <p class="mt-4 text-base md:text-xl text-slate-200 max-w-2xl leading-relaxed">
+                            Rooted in our timeless motto <strong class="text-brand-orange">"अप्प दीपो भव"</strong>—Be Your Own Light—we guide students to lead with clarity and knowledge.
+                        </p>
+                        <div class="mt-8 flex flex-wrap gap-4">
+                            <a href="#academics" onclick="showSection('academics')" class="bg-brand-orange hover:bg-brand-orange/90 text-white font-bold px-8 py-3.5 rounded-full shadow-lg shadow-brand-orange/30 transition text-sm uppercase tracking-wider">Our Curriculum</a>
+                            <a href="#mates" onclick="showSection('mates')" class="bg-transparent hover:bg-white/10 text-white border-2 border-white/60 font-bold px-8 py-3.5 rounded-full transition text-sm uppercase tracking-wider">Our Sponsoring Body</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carousel Controls -->
+            <button onclick="prevSlide()" class="absolute left-4 top-1/2 -translate-y-1/2 bg-white/10 hover:bg-white/35 text-white p-3 rounded-full transition duration-300 backdrop-blur-sm z-20" aria-label="Previous Slide">
+                <i class="fa-solid fa-chevron-left text-lg"></i>
+            </button>
+            <button onclick="nextSlide()" class="absolute right-4 top-1/2 -translate-y-1/2 bg-white/10 hover:bg-white/35 text-white p-3 rounded-full transition duration-300 backdrop-blur-sm z-20" aria-label="Next Slide">
+                <i class="fa-solid fa-chevron-right text-lg"></i>
+            </button>
+
+            <!-- Dots -->
+            <div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-3 z-20">
+                <button onclick="setSlide(0)" class="w-3 h-3 rounded-full bg-white transition slide-dot active-dot" aria-label="Slide 1"></button>
+                <button onclick="setSlide(1)" class="w-3 h-3 rounded-full bg-white/50 hover:bg-white transition slide-dot" aria-label="Slide 2"></button>
+            </div>
+        </div>
+
+
+        <!-- WELCOME SECTION (With Logo Showcase) -->
+        <div class="max-w-7xl mx-auto px-4 md:px-8 py-16">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Details -->
+                <div class="lg:col-span-7">
+                    <span class="text-sm font-bold text-brand-orange uppercase tracking-wider block mb-2">Welcome to MAGS, Rohini</span>
+                    <h2 class="text-3xl md:text-5xl font-black text-brand-navy leading-tight">
+                        Inspiring Global Leaders of <span class="text-brand-blue">Tomorrow</span>
+                    </h2>
+                    
+                    <!-- Motto Callout inside a beautiful box -->
+                    <div class="my-6 p-4 border-l-4 border-brand-orange bg-brand-cream rounded-r-xl flex items-center gap-4">
+                        <div class="bg-white p-3 rounded-full shadow-md text-brand-orange text-2xl">
+                            <i class="fa-solid fa-fire"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs font-semibold text-slate-500 uppercase tracking-widest">Our Inspiring Motto</p>
+                            <p class="text-lg md:text-xl font-bold text-brand-navy leading-tight">अप्प दीपो भव: <span class="text-slate-500 text-sm font-normal block md:inline md:ml-2">(Be Your Own Light)</span></p>
+                        </div>
+                    </div>
+
+                    <p class="text-slate-600 leading-relaxed text-base">
+                        At Maharaja Agrasen Global School, we cultivate academic rigor, personal responsibility, and cultural awareness. Operating since <strong>2018</strong> as a vibrant co-educational institution in Sector 22, Rohini, we provide an extensive array of world-class resources. Supported by the legendary <strong>Maharaja Agrasen Technical Education Society (MATES)</strong>, we ensure that every student's learning experience is filled with state-of-the-art facilities, specialized labs, and premium global outlooks.
+                    </p>
+                    <p class="mt-4 text-slate-600 leading-relaxed text-base">
+                        Our school integrates customized pedagogical practices based on research-driven teaching methodologies, empowering young scholars to transition naturally into critical thinkers and innovative problem solvers.
+                    </p>
+
+                    <div class="mt-8 grid grid-cols-2 sm:grid-cols-3 gap-4">
+                        <div class="p-4 bg-slate-100 rounded-xl hover:bg-brand-navy hover:text-white transition duration-300">
+                            <p class="text-3xl font-black text-brand-orange">100%</p>
+                            <p class="text-xs font-medium uppercase tracking-wider mt-1 text-slate-500 hover-inherit-color">CBSE Syllabus Standard</p>
+                        </div>
+                        <div class="p-4 bg-slate-100 rounded-xl hover:bg-brand-navy hover:text-white transition duration-300">
+                            <p class="text-3xl font-black text-brand-orange">1:15</p>
+                            <p class="text-xs font-medium uppercase tracking-wider mt-1 text-slate-500 hover-inherit-color">Teacher-Student Ratio</p>
+                        </div>
+                        <div class="p-4 bg-slate-100 rounded-xl hover:bg-brand-navy hover:text-white transition duration-300 col-span-2 sm:col-span-1">
+                            <p class="text-3xl font-black text-brand-orange">2018</p>
+                            <p class="text-xs font-medium uppercase tracking-wider mt-1 text-slate-500 hover-inherit-color">Year of Founding</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Card (Logo and Quick Contact Card) -->
+                <div class="lg:col-span-5 bg-gradient-to-br from-brand-navy to-brand-blue text-white rounded-2xl p-8 relative overflow-hidden shadow-2xl">
+                    <!-- Background shapes -->
+                    <div class="absolute right-0 bottom-0 opacity-10 translate-x-12 translate-y-12">
+                        <i class="fa-solid fa-graduation-cap text-[300px]"></i>
+                    </div>
+                    
+                    <div class="relative z-10 flex flex-col h-full justify-between">
+                        <div class="flex items-center gap-4 border-b border-white/10 pb-6 mb-6">
+                            <img src="image_97853d.jpg" alt="MAGS Logo" class="h-16 w-auto bg-white p-2 rounded-xl" onerror="this.onerror=null; this.src='https://placehold.co/400x160/ffffff/0b2545?text=MAGS+Logo'">
+                            <div>
+                                <span class="text-xs uppercase tracking-widest text-brand-orange font-bold">Maharaja Agrasen</span>
+                                <h3 class="text-xl font-bold">Global School, Rohini</h3>
+                            </div>
+                        </div>
+
+                        <h4 class="text-lg font-bold text-brand-orange mb-3"><i class="fa-regular fa-star mr-2"></i>Why Choose MAGS?</h4>
+                        <ul class="space-y-3.5 text-sm text-slate-200">
+                            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-brand-green mt-1"></i> Under the world-renowned management of MATES</li>
+                            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-brand-green mt-1"></i> Safe, supportive &amp; high-tech smart campus</li>
+                            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-brand-green mt-1"></i> Smart classes, Robotics &amp; STEM excellence</li>
+                            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-brand-green mt-1"></i> Balanced development in Co-Curricular &amp; Athletics</li>
+                            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-brand-green mt-1"></i> Individualized personal tutoring programs</li>
+                        </ul>
+
+                        <div class="mt-8 pt-6 border-t border-white/10 flex items-center justify-between">
+                            <div>
+                                <p class="text-xs text-slate-400">Curriculum</p>
+                                <p class="text-sm font-semibold">Primary &amp; Senior Public School</p>
+                            </div>
+                            <a href="#admissions" onclick="showSection('admissions')" class="bg-brand-orange hover:bg-brand-orange/90 text-white font-bold text-xs uppercase tracking-wider px-4 py-2.5 rounded-lg transition">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ACADEMIC & CO-CURRICULAR CARD SLIDERS -->
+        <div class="bg-slate-100 py-16">
+            <div class="max-w-7xl mx-auto px-4 md:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <span class="text-xs font-extrabold text-brand-orange uppercase tracking-widest bg-brand-cream py-1 px-3 rounded-full">Core Excellence</span>
+                    <h2 class="text-3xl md:text-4xl font-black text-brand-navy mt-3">Exemplary Educational Architecture</h2>
+                    <p class="text-slate-500 text-sm mt-2">Delivering dynamic academic modules designed to inspire natural curiosity and structured mental growth.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Academic Block -->
+                    <div class="bg-white rounded-2xl shadow-xl hover:-translate-y-2 transition duration-300 flex flex-col justify-between overflow-hidden group">
+                        <div class="relative overflow-hidden h-48">
+                            <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?q=80&w=800" alt="Academics" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute top-4 left-4 bg-brand-blue text-white p-3 rounded-xl text-center shadow-lg leading-none">
+                                <i class="fa-solid fa-book-open text-xl"></i>
+                            </div>
+                        </div>
+                        <div class="p-6 flex-grow">
+                            <h3 class="text-xl font-bold text-brand-navy">Premium Academic Program</h3>
+                            <p class="text-slate-500 text-sm mt-3 leading-relaxed">
+                                Curriculums meticulously mapped to CBSE structures, supported by audio-visual smart board screens and immersive experiential learning guides.
+                            </p>
+                        </div>
+                        <div class="p-6 border-t border-slate-100">
+                            <a href="#academics" onclick="showSection('academics')" class="text-brand-orange font-bold text-sm flex items-center gap-2 group-hover:text-brand-blue transition">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Innovation Block -->
+                    <div class="bg-white rounded-2xl shadow-xl hover:-translate-y-2 transition duration-300 flex flex-col justify-between overflow-hidden group">
+                        <div class="relative overflow-hidden h-48">
+                            <img src="https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=800" alt="STEM Labs" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute top-4 left-4 bg-brand-green text-white p-3 rounded-xl text-center shadow-lg leading-none">
+                                <i class="fa-solid fa-flask-vial text-xl"></i>
+                            </div>
+                        </div>
+                        <div class="p-6 flex-grow">
+                            <h3 class="text-xl font-bold text-brand-navy">STEM, Robotics &amp; AI</h3>
+                            <p class="text-slate-500 text-sm mt-3 leading-relaxed">
+                                Our bespoke innovative lab facilities encourage real-time programming, dynamic science models, and robotic configurations from a foundational stage.
+                            </p>
+                        </div>
+                        <div class="p-6 border-t border-slate-100">
+                            <a href="#academics" onclick="showSection('academics')" class="text-brand-orange font-bold text-sm flex items-center gap-2 group-hover:text-brand-blue transition">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Holistic Development -->
+                    <div class="bg-white rounded-2xl shadow-xl hover:-translate-y-2 transition duration-300 flex flex-col justify-between overflow-hidden group">
+                        <div class="relative overflow-hidden h-48">
+                            <img src="https://images.unsplash.com/photo-1544698310-74ea9d1c8258?q=80&w=800" alt="Athletics" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute top-4 left-4 bg-brand-orange text-white p-3 rounded-xl text-center shadow-lg leading-none">
+                                <i class="fa-solid fa-palette text-xl"></i>
+                            </div>
+                        </div>
+                        <div class="p-6 flex-grow">
+                            <h3 class="text-xl font-bold text-brand-navy">Arts &amp; Sports Complex</h3>
+                            <p class="text-slate-500 text-sm mt-3 leading-relaxed">
+                                Fostering well-balanced individuals through daily athletic sessions, professional indoor coaching, music, and performance stages.
+                            </p>
+                        </div>
+                        <div class="p-6 border-t border-slate-100">
+                            <a href="#academics" onclick="showSection('academics')" class="text-brand-orange font-bold text-sm flex items-center gap-2 group-hover:text-brand-blue transition">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAST FACTS BANNER -->
+        <div class="bg-brand-navy text-white py-12 relative overflow-hidden">
+            <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-blue-900/50 via-brand-navy to-brand-navy opacity-80"></div>
+            <div class="max-w-7xl mx-auto px-4 md:px-8 relative z-10 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <i class="fa-solid fa-users text-4xl text-brand-orange mb-3"></i>
+                    <p class="text-4xl font-extrabold text-white">800+</p>
+                    <p class="text-xs uppercase tracking-widest text-slate-400 mt-1 font-semibold">Active Scholars</p>
+                </div>
+                <div>
+                    <i class="fa-solid fa-chalkboard-user text-4xl text-brand-green mb-3"></i>
+                    <p class="text-4xl font-extrabold text-white">60+</p>
+                    <p class="text-xs uppercase tracking-widest text-slate-400 mt-1 font-semibold">Expert Faculty</p>
+                </div>
+                <div>
+                    <i class="fa-solid fa-school text-4xl text-brand-sky mb-3"></i>
+                    <p class="text-4xl font-extrabold text-white">2.5 Acre</p>
+                    <p class="text-xs uppercase tracking-widest text-slate-400 mt-1 font-semibold">Green Campus</p>
+                </div>
+                <div>
+                    <i class="fa-solid fa-award text-4xl text-brand-gold mb-3"></i>
+                    <p class="text-4xl font-extrabold text-white">15+</p>
+                    <p class="text-xs uppercase tracking-widest text-slate-400 mt-1 font-semibold">Extracurriculars</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==================== 2. ABOUT US SECTION ==================== -->
+    <section id="sec-about" class="spa-section hidden py-16">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-extrabold text-brand-orange uppercase tracking-widest bg-brand-cream py-1 px-3 rounded-full">About The School</span>
+                <h2 class="text-3xl md:text-5xl font-black text-brand-navy mt-3">Legacy of Agrasen</h2>
+                <p class="text-slate-500 text-sm mt-2">Established to extend Maharaja Agrasen Technical Education Society’s elite academic system into premier school level coaching.</p>
+            </div>
+
+            <!-- Vision and Mission Card Layout -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <div class="lg:col-span-8 space-y-8">
+                    <!-- History and Ethos -->
+                    <div class="bg-white rounded-2xl p-8 shadow-md border border-slate-100">
+                        <h3 class="text-2xl font-bold text-brand-navy flex items-center gap-2"><i class="fa-solid fa-landmark-dome text-brand-orange"></i> History and Ethos</h3>
+                        <p class="text-slate-600 mt-4 leading-relaxed">
+                            Established in <strong>2018</strong>, Maharaja Agrasen Global School (MAGS) is a state-of-the-art public school carrying forward the high educational benchmarks set by the <strong>Maharaja Agrasen Technical Education Society (MATES)</strong>, founded in 1998 under the extraordinary leadership of legendary educationalist, activist, and three-time MLA of Delhi, <strong>Dr. Nand Kishore Garg</strong>.
+                        </p>
+                        <p class="text-slate-600 mt-4 leading-relaxed">
+                            The school philosophy is deeply inspired by the great king <strong>Maharaja Agrasen</strong>—an icon of peace, equality, and compassion, who pioneered real democratic socialism with his famous concept of <em>"Ek Rupiya, Ek Eent"</em> (One Rupee, One Brick). Our primary motto, <strong>"अप्प दीपो भव:"</strong> (Be Your Own Light), serves as a constant guidance force, urging students to expand their intellectual abilities and let their inner fire of knowledge illuminate their communities.
+                        </p>
+                    </div>
+
+                    <!-- Vision & Mission -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div class="bg-gradient-to-br from-brand-navy to-brand-blue text-white rounded-2xl p-8 shadow-md relative overflow-hidden">
+                            <div class="absolute right-0 bottom-0 opacity-10 translate-x-4 translate-y-4">
+                                <i class="fa-regular fa-lightbulb text-9xl"></i>
+                            </div>
+                            <h4 class="text-xl font-bold text-brand-orange flex items-center gap-2"><i class="fa-solid fa-eye"></i> Our Vision</h4>
+                            <p class="text-sm text-slate-200 mt-4 leading-relaxed">
+                                To establish a robust template of global school education, cultivating intellectual brilliance and national cultural ethics. We envision students graduating with critical analytical minds ready to tackle global issues.
+                            </p>
+                        </div>
+                        <div class="bg-white rounded-2xl p-8 shadow-md border border-slate-100 relative overflow-hidden">
+                            <div class="absolute right-0 bottom-0 opacity-5 text-slate-900 translate-x-4 translate-y-4">
+                                <i class="fa-solid fa-bullseye text-9xl"></i>
+                            </div>
+                            <h4 class="text-xl font-bold text-brand-navy flex items-center gap-2"><i class="fa-solid fa-bullseye text-brand-orange"></i> Our Mission</h4>
+                            <ul class="text-sm text-slate-600 mt-4 space-y-3 leading-relaxed">
+                                <li class="flex gap-2"><i class="fa-solid fa-square-check text-brand-green mt-1"></i> Impart top academic knowledge with global tech integration.</li>
+                                <li class="flex gap-2"><i class="fa-solid fa-square-check text-brand-green mt-1"></i> Cultivate deep personal values and ethical sensitivity.</li>
+                                <li class="flex gap-2"><i class="fa-solid fa-square-check text-brand-green mt-1"></i> Provide a green, spacious and modern learning campus.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Sidebar Details -->
+                <div class="lg:col-span-4 space-y-8">
+                    <!-- Quick Info Desk -->
+                    <div class="bg-white rounded-2xl p-6 shadow-md border border-slate-100">
+                        <h4 class="text-lg font-bold text-brand-navy border-b border-slate-100 pb-4 mb-4"><i class="fa-solid fa-circle-info text-brand-orange mr-2"></i>School Facts</h4>
+                        <div class="space-y-4">
+                            <div class="flex justify-between text-sm border-b border-slate-50 pb-2">
+                                <span class="text-slate-500 font-medium">Institution Name:</span>
+                                <span class="font-bold text-brand-navy text-right">Maharaja Agrasen Global School</span>
+                            </div>
+                            <div class="flex justify-between text-sm border-b border-slate-50 pb-2">
+                                <span class="text-slate-500 font-medium">Year Established:</span>
+                                <span class="font-bold text-brand-navy">2018</span>
+                            </div>
+                            <div class="flex justify-between text-sm border-b border-slate-50 pb-2">
+                                <span class="text-slate-500 font-medium">Sponsoring Society:</span>
+                                <span class="font-bold text-brand-blue text-right">MATES, New Delhi</span>
+                            </div>
+                            <div class="flex justify-between text-sm border-b border-slate-50 pb-2">
+                                <span class="text-slate-500 font-medium">Affiliation Standard:</span>
+                                <span class="font-bold text-brand-navy">CBSE-aligned Syllabus</span>
+                            </div>
+                            <div class="flex justify-between text-sm border-b border-slate-50 pb-2">
+                                <span class="text-slate-500 font-medium">Co-Ed Status:</span>
+                                <span class="font-bold text-brand-navy">Yes (Co-Educational)</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-500 font-medium">Grades Taught:</span>
+                                <span class="font-bold text-brand-navy">Pre-Nursery to Grade XII</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Download Brocure -->
+                    <div class="bg-gradient-to-r from-brand-orange to-red-500 text-white rounded-2xl p-6 shadow-md text-center">
+                        <i class="fa-solid fa-file-pdf text-4xl mb-3"></i>
+                        <h4 class="text-lg font-bold">Prospectus 2026-27</h4>
+                        <p class="text-xs text-white/80 mt-1 mb-4">Read about admissions, academic guidelines, school uniform, and calendars.</p>
+                        <button onclick="triggerDownloadMock()" class="w-full bg-white text-brand-orange hover:bg-brand-cream font-bold py-2.5 rounded-lg transition text-xs uppercase tracking-wider">
+                            <i class="fa-solid fa-download mr-1"></i> Download Prospectus
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==================== 3. MATES SOCIETY SECTION ==================== -->
+    <section id="sec-mates" class="spa-section hidden py-16">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs font-extrabold text-brand-orange uppercase tracking-widest bg-brand-cream py-1 px-3 rounded-full">Sponsoring Body</span>
+                <h2 class="text-3xl md:text-5xl font-black text-brand-navy mt-3">Maharaja Agrasen Technical Education Society</h2>
+                <p class="text-slate-500 text-sm mt-2">MATES is a premium education trust comprising visionary industrialists, social activists, and eminent professionals dedicated to building stellar academies of global value.</p>
+            </div>
+
+            <!-- Dr. Nand Kishore Garg Highlight -->
+            <div class="bg-gradient-to-br from-slate-50 to-brand-cream border border-slate-200 rounded-3xl p-8 mb-16 shadow-lg">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-3 flex flex-col items-center text-center">
+                        <div class="w-48 h-48 rounded-full border-4 border-white shadow-xl overflow-hidden bg-white flex items-center justify-center text-brand-navy">
+                            <!-- Visual Avatar Placeholder -->
+                            <i class="fa-solid fa-user-tie text-8xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-navy mt-4">Dr. Nand Kishore Garg</h3>
+                        <p class="text-xs text-brand-orange font-bold uppercase tracking-wider">Founder &amp; Chief Advisor, MATES</p>
+                        <p class="text-xs text-slate-500 mt-1">Chancellor, MAU Baddi • 3-Time Delhi MLA</p>
+                    </div>
+                    <div class="lg:col-span-9">
+                        <span class="text-xs font-bold text-brand-orange uppercase tracking-widest block mb-1">A Visionary's Legacy</span>
+                        <h4 class="text-2xl font-black text-brand-navy">Leading with Compassion and Devotion</h4>
+                        <p class="text-slate-600 mt-4 leading-relaxed">
+                            Under the incredible leadership of <strong>Dr. Nand Kishore Garg</strong>, MATES has transformed the face of professional and general school education in India. Dr. Garg's humanitarian ideals have united major driving forces to support and empower the education sector. Guided by the values of philanthropy, deep learning, and cultural pride, MATES continues to set extraordinary benchmarks in its multi-disciplinary institutions.
+                        </p>
+                        <blockquote class="italic text-brand-blue border-l-4 border-brand-orange pl-4 py-2 mt-4 text-sm bg-white/50 rounded-r-lg">
+                            "Education is not merely for professional success but for shaping values, nurturing community, and lighting a light that helps children find their unique pathways. 'अप्प दीपो भव:' is the soul of our mission."
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Society Office Bearers List -->
+            <div class="mb-16">
+                <h3 class="text-2xl font-extrabold text-brand-navy mb-8 text-center flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-users text-brand-orange"></i> Society Promoters &amp; Office Bearers
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Sh. Vineet Kumar Lohia -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-md text-center hover:shadow-lg transition">
+                        <div class="w-20 h-20 mx-auto rounded-full bg-brand-cream flex items-center justify-center text-brand-navy text-3xl mb-4">
+                            <i class="fa-solid fa-user-shield"></i>
+                        </div>
+                        <h4 class="font-bold text-brand-navy">Sh. Vineet Kumar Lohia</h4>
+                        <p class="text-xs font-semibold text-brand-orange uppercase tracking-wider mt-1">Chairman</p>
+                        <p class="text-xs text-slate-500 mt-2">Visionary Entrepreneur &amp; Philanthropist leading MATES administration</p>
+                    </div>
+                    <!-- Shri S.P. Aggarwal, IAS (Retd.) -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-md text-center hover:shadow-lg transition">
+                        <div class="w-20 h-20 mx-auto rounded-full bg-brand-cream flex items-center justify-center text-brand-navy text-3xl mb-4">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                        <h4 class="font-bold text-brand-navy">Shri S.P. Aggarwal, IAS (Retd.)</h4>
+                        <p class="text-xs font-semibold text-brand-orange uppercase tracking-wider mt-1">Executive Chairman</p>
+                        <p class="text-xs text-slate-500 mt-2">Former senior civil servant bringing elite administrative guidelines</p>
+                    </div>
+                    <!-- Er. T.R. Garg -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-md text-center hover:shadow-lg transition">
+                        <div class="w-20 h-20 mx-auto rounded-full bg-brand-cream flex items-center justify-center text-brand-navy text-3xl mb-4">
+                            <i class="fa-solid fa-file-signature"></i>
+                        </div>
+                        <h4 class="font-bold text-brand-navy">Er. T.R. Garg</h4>
+                        <p class="text-xs font-semibold text-brand-orange uppercase tracking-wider mt-1">General Secretary</p>
+                        <p class="text-xs text-slate-500 mt-2">Coordinating technological development and physical infrastructure</p>
+                    </div>
+                    <!-- Shri Anand Kumar Gupta -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-md text-center hover:shadow-lg transition">
+                        <div class="w-20 h-20 mx-auto rounded-full bg-brand-cream flex items-center justify-center text-brand-navy text-3xl mb-4">
+                            <i class="fa-solid fa-wallet"></i>
+                        </div>
+                        <h4 class="font-bold text-brand-navy">Sh. Anand Kumar Gupta</h4>
+                        <p class="text-xs font-semibold text-brand-orange uppercase tracking-wider mt-1">Treasurer</p>
+                        <p class="text-xs text-slate-500 mt-2">Aiding capital support and long term financial structure policies</p>
+                    </div>
+                </div>
+
+                <!-- Secondary Office Bearers -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
+                    <div class="bg-slate-50 p-5 rounded-xl border border-slate-100 text-center">
+                        <h5 class="font-bold text-slate-700">Shri Manoj Singhal</h5>
+                        <p class="text-xs text-brand-orange font-bold uppercase tracking-widest mt-0.5">Senior Vice Chairman</p>
+                    </div>
+                    <div class="bg-slate-50 p-5 rounded-xl border border-slate-100 text-center">
+                        <h5 class="font-bold text-slate-700">Shri Gyanendra Srivastava, IAS (Retd.)</h5>
+                        <p class="text-xs text-brand-orange font-bold uppercase tracking-widest mt-0.5">Chief Executive</p>
+                    </div>
+                    <div class="bg-slate-50 p-5 rounded-xl border border-slate-100 text-center">
+                        <h5 class="font-bold text-slate-700">Prof. (Dr.) M.L. Goyal</h5>
+                        <p class="text-xs text-brand-orange font-bold uppercase tracking-widest mt-0.5">Vice Chairman (Academics)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sister Institutions -->
+            <div>
+                <h3 class="text-2xl font-extrabold text-brand-navy mb-8 text-center flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-graduation-cap text-brand-orange"></i> MATES Sponsoring Sister Institutions
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                    <!-- MAIT -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:border-brand-blue hover:shadow-md transition">
+                        <h4 class="font-extrabold text-brand-blue text-lg">MAIT (1999)</h4>
+                        <p class="text-xs text-slate-400 uppercase font-semibold mt-1">GGSIPU Affiliated</p>
+                        <p class="text-xs text-slate-600 mt-3">Maharaja Agrasen Institute of Technology - Elite technology, AI, CSE engineering college.</p>
+                    </div>
+                    <!-- MAIMS -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:border-brand-blue hover:shadow-md transition">
+                        <h4 class="font-extrabold text-brand-blue text-lg">MAIMS (2003)</h4>
+                        <p class="text-xs text-slate-400 uppercase font-semibold mt-1">NAAC Grade A++</p>
+                        <p class="text-xs text-slate-600 mt-3">Maharaja Agrasen Institute of Management Studies - Premium business and journalism school.</p>
+                    </div>
+                    <!-- MAU -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:border-brand-blue hover:shadow-md transition">
+                        <h4 class="font-extrabold text-brand-blue text-lg">MAU Baddi (2013)</h4>
+                        <p class="text-xs text-slate-400 uppercase font-semibold mt-1">Private University, H.P.</p>
+                        <p class="text-xs text-slate-600 mt-3">Maharaja Agrasen University - Comprehensive multi-discipline higher research university.</p>
+                    </div>
+                    <!-- MAGS -->
+                    <div class="bg-brand-cream p-6 rounded-2xl border-2 border-brand-orange shadow-sm">
+                        <div class="flex justify-between items-center">
+                            <h4 class="font-extrabold text-brand-navy text-lg">MAGS (2018)</h4>
+                            <span class="bg-brand-orange text-white text-[9px] px-1.5 py-0.5 rounded font-bold uppercase">This Campus</span>
+                        </div>
+                        <p class="text-xs text-slate-400 uppercase font-semibold mt-1">Sector 22, Rohini</p>
+                        <p class="text-xs text-slate-600 mt-3">Maharaja Agrasen Global School - Fostering global values on foundational primary-senior standards.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==================== 4. LEADERSHIP SECTION ==================== -->
+    <section id="sec-leadership" class="spa-section hidden py-16">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-extrabold text-brand-orange uppercase tracking-widest bg-brand-cream py-1 px-3 rounded-full">School Leaders</span>
+                <h2 class="text-3xl md:text-5xl font-black text-brand-navy mt-3">Leading the Global Path</h2>
+                <p class="text-slate-500 text-sm mt-2">MEET the core leaders managing the daily operations, pedagogical excellence, and future growth of MAGS, Rohini.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Director Sh. B. L. Mahajan -->
+                <div class="bg-white rounded-3xl p-8 border border-slate-100 shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-6 border-b border-slate-100 pb-6">
+                            <div class="w-24 h-24 rounded-2xl bg-brand-cream text-brand-navy text-4xl flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-user-gear"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-brand-navy">Sh. B. L. Mahajan</h3>
+                                <p class="text-sm font-semibold text-brand-orange uppercase tracking-wider mt-1">Director, Maharaja Agrasen Global School</p>
+                                <p class="text-xs text-slate-500">Distinguished Administrator &amp; Educationalist</p>
+                            </div>
+                        </div>
+                        <div class="mt-6 space-y-4 text-slate-600 text-sm leading-relaxed">
+                            <p>
+                                Welcome to Maharaja Agrasen Global School! As the Director, it is my privilege to coordinate an ecosystem where education breaks boundaries. Working in synchrony with MATES guidelines, our ultimate target is to deliver high-quality, comprehensive pedagogy matching standard global modules.
+                            </p>
+                            <p>
+                                We prioritize creating a safe learning sanctuary for our students, complete with cutting-edge laboratories, STEM innovations, and structured environments that naturally motivate learning.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="mt-8 pt-6 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+                        <span>Email: director@magsrohini.edu.in</span>
+                        <span><i class="fa-solid fa-envelope"></i> Message Desk</span>
+                    </div>
+                </div>
+
+                <!-- Principal Dr. Shalini Sharma -->
+                <div class="bg-white rounded-3xl p-8 border border-slate-100 shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-6 border-b border-slate-100 pb-6">
+                            <div class="w-24 h-24 rounded-2xl bg-brand-cream text-brand-navy text-4xl flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-school-flag"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-brand-navy">Dr. Shalini Sharma</h3>
+                                <p class="text-sm font-semibold text-brand-orange uppercase tracking-wider mt-1">Principal, MAGS Rohini</p>
+                                <p class="text-xs text-slate-500">Ph.D. in Education | 20+ Years Excellence</p>
+                            </div>
+                        </div>
+                        <div class="mt-6 space-y-4 text-slate-600 text-sm leading-relaxed">
+                            <p>
+                                In every child, there is a sleeping star of genius. Our core task here at MAGS, is to find the spark and turn it into a beacon of knowledge. In line with <strong class="text-brand-orange">"अप्प दीपो भव:"</strong>, we construct classroom architectures that trigger high interactive participation from student communities.
+                            </p>
+                            <p>
+                                From Pre-Nursery play wings to advanced science blocks, we constantly adapt our academic standards to meet NEP 2020 objectives, ensuring a highly integrated, practical, and enjoyable school tenure.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="mt-8 pt-6 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+                        <span>Email: principal@magsrohini.edu.in</span>
+                        <span><i class="fa-solid fa-envelope"></i> Message Desk</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==================== 5. ACADEMICS & CURRICULUM SECTION ==================== -->
+    <section id="sec-academics" class="spa-section hidden py-16">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-extrabold text-brand-orange uppercase tracking-widest bg-brand-cream py-1 px-3 rounded-full">Course Architecture</span>
+                <h2 class="text-3xl md:text-5xl font-black text-brand-navy mt-3">The MAGS Curriculum</h2>
+                <p class="text-slate-500 text-sm mt-2">Fostering standard holistic competencies across logical, linguistic, physical, and digital landscapes.</p>
+            </div>
+
+            <!-- Tabbed Academic Blocks -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Nav Tabs Left -->
+                <div class="lg:col-span-3 flex flex-col gap-3">
+                    <button onclick="setActiveAcademicTab('pre-primary')" id="tab-btn-pre-primary" class="academic-tab-btn active-academic-tab text-left p-4 rounded-xl border border-slate-200 transition font-bold text-sm shadow-sm flex items-center gap-3">
+                        <i class="fa-solid fa-face-smile text-lg"></i> Pre-Primary (Nursery - KG)
+                    </button>
+                    <button onclick="setActiveAcademicTab('primary')" id="tab-btn-primary" class="academic-tab-btn text-left p-4 rounded-xl border border-slate-200 transition font-bold text-sm shadow-sm flex items-center gap-3">
+                        <i class="fa-solid fa-cubes text-lg"></i> Primary Wings (Class I - V)
+                    </button>
+                    <button onclick="setActiveAcademicTab('middle')" id="tab-btn-middle" class="academic-tab-btn text-left p-4 rounded-xl border border-slate-200 transition font-bold text-sm shadow-sm flex items-center gap-3">
+                        <i class="fa-solid fa-atom text-lg"></i> Middle School (Class VI - VIII)
+                    </button>
+                    <button onclick="setActiveAcademicTab('senior')" id="tab-btn-senior" class="academic-tab-btn text-left p-4 rounded-xl border border-slate-200 transition font-bold text-sm shadow-sm flex items-center gap-3">
+                        <i class="fa-solid fa-award text-lg"></i> High &amp; Senior Secondary
+                    </button>
+                </div>
+
+                <!-- Contents Right -->
+                <div class="lg:col-span-9 bg-white p-8 rounded-2xl border border-slate-100 shadow-xl min-h-[350px]">
+                    <!-- pre-primary -->
+                    <div id="tab-content-pre-primary" class="academic-tab-content block">
+                        <h4 class="text-2xl font-bold text-brand-navy flex items-center gap-2"><i class="fa-solid fa-child text-brand-orange"></i> Pre-Primary: Playful Foundation</h4>
+                        <p class="text-slate-600 mt-4 leading-relaxed">
+                            Our Pre-Primary program focuses on developing coordination, cognitive clarity, and basic socialization. Using playway methods and tactile educational materials, children explore letters, colors, numbers, and nature in safe, vibrant physical spaces.
+                        </p>
+                        <h5 class="font-semibold text-brand-blue mt-6 mb-2">Key Highlights:</h5>
+                        <ul class="space-y-2 text-sm text-slate-600 grid grid-cols-1 md:grid-cols-2">
+                            <li class="flex gap-2"><i class="fa-solid fa-check text-brand-green mt-1"></i> Interactive story-telling sessions</li>
+                            <li class="flex gap-2"><i class="fa-solid fa-check text-brand-green mt-1"></i> Sand-play &amp; water-play activities</li>
+                            <li class="flex gap-2"><i class="fa-solid fa-check text-brand-green mt-1"></i> Fine motor skill development</li>
+                            <li class="flex gap-2"><i class="fa-solid fa-check text-brand-green mt-1"></i> Basic audio-visual interactive rooms</li>
+                        </ul>
+                    </div>
+
+                    <!-- primary -->
+                    <div id="tab-content-primary" class="academic-tab-content hidden">
+                        <h4 class="text-2xl font-bold text-brand-navy flex items-center gap-2"><i class="fa-solid fa-pencil text-brand-orange"></i> Primary Wings: Analytical Expansion</h4>
+                        <p class="text-slate-600 mt-4 leading-relaxed">
+                            Primary stages introduce systematic learning of regional languages, mathematics, EVS, and computing techniques. The focus is to transform curiosity into structural questioning habits and deep comprehension.
+                        </p>
+                        <h5 class="font-semibold text-brand-blue mt-6 mb-2">Key Highlights:</h5>
+                        <ul class="space-y-2 text-sm text-slate-600 grid grid-cols-1 md:grid-cols-2">
+                            <li class="flex gap-2"><i class="fa-solid fa-check text-brand-green mt-1"></i> STEM foundation programs</li>
+                            <li class="flex gap-2"><i class="fa-solid fa-check text-brand-green mt-1"></i> Mental Math and Puzzle workshops</li>
+                            <li class="flex gap-2"><i class="fa-solid fa-check text-brand-green mt-1"></i> Environmental excursion projects</li>
+                            <li class="flex gap-2"><i class="fa-solid fa-check text-brand-green mt-1"></i> Arts, crafts &amp; dramatics integration</li>
+                        </ul>
+                    </div>
+
+                    <!-- middle -->
+                    <div id="tab-content-middle" class="academic-tab-content hidden">
+                        <h4 class="text-2xl font-bold text-brand-navy flex items-center gap-2"><i class="fa-solid fa-flask-vial text-brand-orange"></i> Middle School: Scientific Research</h4>
+                        <p class="text-slate-600 mt-4 leading-relaxed">
+                            For Class VI to VIII, we bifurcate General Science into physics, chemistry, and biology, and Social Sciences into history, civics, and geography. Advanced digital coding, computational logic, and robotics are introduced in dedicated workspaces.
+                        </p>
+                        <h5 class="font-semibold text-brand-blue mt-6 mb-2">Key Highlights:</h5>
+                        <ul class="space-y-2 text-sm text-slate-600 grid grid-cols-1 md:grid-cols-2">
+                            <li class="flex gap-2"><i class="fa-solid fa-check text-brand-green mt-1"></i> Fully functional physical and chemical labs</li>
+                            <li class="flex gap-2"><i class="fa-solid fa-check text-brand-green mt-1"></i> Python &amp; Web development basics</li>
+                            <li class="flex gap-2"><i class="fa-solid fa-check text-brand-green mt-1"></i> Inter-school debating circuits</li>
+                            <li class="flex gap-2"><i class="fa-solid fa-check text-brand-green mt-1"></i> Professional field hockey &amp; skating</li>
+                        </ul>
+                    </div>
+
+                    <!-- senior -->
+                    <div id="tab-content-senior" class="academic-tab-content hidden">
+                        <h4 class="text-2xl font-bold text-brand-navy flex items-center gap-2"><i class="fa-solid fa-medal text-brand-orange"></i> High &amp; Senior Secondary: Global Ready</h4>
+                        <p class="text-slate-600 mt-4 leading-relaxed">
+                            With specialized divisions (Science, Commerce, Humanities), we prepare senior scholars for standard board exam matrices alongside competitive examinations like JEE, NEET, and CLAT. Special career development modules are held with MATES industry veterans.
+                        </p>
+                        <h5 class="font-semibold text-brand-blue mt-6 mb-2">Key Highlights:</h5>
+                        <ul class="space-y-2 text-sm text-slate-600 grid grid-cols-1 md:grid-cols-2">
+                            <li class="flex gap-2"><i class="fa-solid fa-check text-brand-green mt-1"></i> Advanced JEE / NEET preparation frameworks</li>
+                            <li class="flex gap-2"><i class="fa-solid fa-check text-brand-green mt-1"></i> Industry interface with MATES directors</li>
+                            <li class="flex gap-2"><i class="fa-solid fa-check text-brand-green mt-1"></i> High density libraries &amp; tech reserves</li>
+                            <li class="flex gap-2"><i class="fa-solid fa-check text-brand-green mt-1"></i> Leadership mentoring &amp; community aid projects</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <style>
+            .active-academic-tab {
+                background-color: #0B2545 !important;
+                color: #white !important;
+                border-color: #0B2545 !important;
+            }
+            .academic-tab-btn {
+                background-color: #ffffff;
+                color: #334155;
+            }
+            .academic-tab-btn:hover {
+                background-color: #EEF4F8;
+                color: #0B2545;
+            }
+        </style>
+    </section>
+
+
+    <!-- ==================== 6. ADMISSIONS SECTION ==================== -->
+    <section id="sec-admissions" class="spa-section hidden py-16">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-extrabold text-brand-orange uppercase tracking-widest bg-brand-cream py-1 px-3 rounded-full">Admissions 2026-27</span>
+                <h2 class="text-3xl md:text-5xl font-black text-brand-navy mt-3">Begin the Global Journey</h2>
+                <p class="text-slate-500 text-sm mt-2">Review admission parameters, eligibility boundaries, and submit your registration query in minutes.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <!-- Admission criteria and details -->
+                <div class="lg:col-span-6 space-y-8">
+                    <!-- Standard Criteria Box -->
+                    <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-md">
+                        <h3 class="text-xl font-bold text-brand-navy mb-4 border-b border-slate-50 pb-3"><i class="fa-solid fa-id-card-clip text-brand-orange mr-2"></i>Eligibility Criteria</h3>
+                        <div class="space-y-4">
+                            <div class="flex justify-between items-center text-sm border-b border-slate-100 pb-2">
+                                <span class="font-semibold text-slate-700">Pre-Nursery</span>
+                                <span class="text-slate-600">2.5+ Years as of March 31st</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm border-b border-slate-100 pb-2">
+                                <span class="font-semibold text-slate-700">Nursery</span>
+                                <span class="text-slate-600">3+ Years as of March 31st</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm border-b border-slate-100 pb-2">
+                                <span class="font-semibold text-slate-700">Class I</span>
+                                <span class="text-slate-600">5+ Years as of March 31st</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="font-semibold text-slate-700">Class II - IX</span>
+                                <span class="text-slate-600 text-right">Based on School Transfer Certificate &amp; Interaction</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Required Documentation -->
+                    <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-md">
+                        <h3 class="text-xl font-bold text-brand-navy mb-4 border-b border-slate-50 pb-3"><i class="fa-solid fa-folder-open text-brand-orange mr-2"></i>Required Documents</h3>
+                        <ul class="text-sm text-slate-600 space-y-3">
+                            <li class="flex gap-2"><i class="fa-solid fa-caret-right text-brand-orange"></i> Copy of Child's Municipal Birth Certificate</li>
+                            <li class="flex gap-2"><i class="fa-solid fa-caret-right text-brand-orange"></i> 4 Passport size photographs of Child, Mother &amp; Father</li>
+                            <li class="flex gap-2"><i class="fa-solid fa-caret-right text-brand-orange"></i> Proof of Residence (Aadhar Card, Passport, Electricity Bill)</li>
+                            <li class="flex gap-2"><i class="fa-solid fa-caret-right text-brand-orange"></i> Previous class Report Card and Transfer Certificate (if applicable)</li>
+                            <li class="flex gap-2"><i class="fa-solid fa-caret-right text-brand-orange"></i> Certificate of Category (SC/ST/OBC - if applicable)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Interactive Admission Query Form -->
+                <div class="lg:col-span-6">
+                    <div class="bg-white rounded-2xl border border-slate-100 shadow-xl p-8 relative">
+                        <div class="mb-6">
+                            <h3 class="text-2xl font-bold text-brand-navy">Registration Inquiry Desk</h3>
+                            <p class="text-xs text-slate-400 mt-1">Submit this preliminary application form. Our registrar will reach back to you within 24 business hours.</p>
+                        </div>
+
+                        <!-- Success message popup (hidden by default) -->
+                        <div id="form-success-box" class="hidden bg-emerald-50 border border-emerald-200 p-6 rounded-xl text-center mb-6">
+                            <i class="fa-solid fa-circle-check text-emerald-500 text-4xl mb-2"></i>
+                            <h4 class="font-bold text-emerald-800">Query Received Successfully!</h4>
+                            <p class="text-xs text-emerald-600 mt-1">We have logged your application code: <strong id="application-token">MAGS-XXXXX</strong>. Check your phone for details.</p>
+                            <button onclick="resetInquiryForm()" class="mt-4 bg-emerald-500 text-white px-4 py-2 rounded-lg text-xs font-bold uppercase tracking-wider hover:bg-emerald-600 transition">Submit Another Query</button>
+                        </div>
+
+                        <form id="admission-inquiry-form" onsubmit="handleInquirySubmit(event)" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase text-slate-500 mb-1" for="parent-name">Parent Name <span class="text-red-500">*</span></label>
+                                    <input type="text" id="parent-name" required class="w-full px-4 py-2.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-blue" placeholder="John Doe">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase text-slate-500 mb-1" for="parent-phone">Contact Number <span class="text-red-500">*</span></label>
+                                    <input type="tel" id="parent-phone" required pattern="[0-9]{10}" class="w-full px-4 py-2.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-blue" placeholder="10 Digit Phone Number">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase text-slate-500 mb-1" for="child-name">Child's Full Name <span class="text-red-500">*</span></label>
+                                    <input type="text" id="child-name" required class="w-full px-4 py-2.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-blue" placeholder="Little Doe">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase text-slate-500 mb-1" for="grade-apply">Grade for Admission <span class="text-red-500">*</span></label>
+                                    <select id="grade-apply" required class="w-full px-4 py-2.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-blue bg-white">
+                                        <option value="" disabled selected>Select Grade</option>
+                                        <option value="Pre-Nursery">Pre-Nursery</option>
+                                        <option value="Nursery">Nursery</option>
+                                        <option value="KG">Kindergarten</option>
+                                        <option value="Class I-V">Primary (I-V)</option>
+                                        <option value="Class VI-VIII">Middle School (VI-VIII)</option>
+                                        <option value="Class IX-XII">Senior Block (IX-XII)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold uppercase text-slate-500 mb-1" for="parent-email">Parent Email Address</label>
+                                <input type="email" id="parent-email" class="w-full px-4 py-2.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-blue" placeholder="john@example.com">
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold uppercase text-slate-500 mb-1" for="message-notes">Special Comments or Requirements</label>
+                                <textarea id="message-notes" rows="3" class="w-full px-4 py-2.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-blue" placeholder="Please add any specific questions or health details here..."></textarea>
+                            </div>
+
+                            <div class="flex items-start gap-2 pt-2">
+                                <input type="checkbox" id="policy-agree" required class="mt-1 rounded border-slate-300 text-brand-orange focus:ring-brand-orange">
+                                <label for="policy-agree" class="text-xs text-slate-500 leading-tight">I hereby declare that the details provided above are authentic and accurate. I authorize MAGS to send update alerts to my phone number.</label>
+                            </div>
+
+                            <button type="submit" class="w-full bg-brand-orange hover:bg-brand-orange/90 text-white font-bold py-3 rounded-xl transition duration-300 shadow-lg shadow-brand-orange/30 text-sm uppercase tracking-wider">
+                                Register Preliminary Query <i class="fa-solid fa-paper-plane ml-2"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==================== 7. CONTACT US SECTION ==================== -->
+    <section id="sec-contact" class="spa-section hidden py-16">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-extrabold text-brand-orange uppercase tracking-widest bg-brand-cream py-1 px-3 rounded-full">Get In Touch</span>
+                <h2 class="text-3xl md:text-5xl font-black text-brand-navy mt-3">Contact MAGS, Rohini</h2>
+                <p class="text-slate-500 text-sm mt-2">We welcome parents, sponsors, and educational auditors to visit our campus during official hours.</p>
+            </div>
+
+            <!-- Contact Box & Maps -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <!-- Location details and desk hours -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-md">
+                        <h4 class="font-bold text-brand-navy text-lg border-b border-slate-100 pb-3 mb-4 flex items-center gap-2">
+                            <i class="fa-solid fa-headset text-brand-orange"></i> Reach Out Directly
+                        </h4>
+                        <div class="space-y-4">
+                            <div class="flex gap-4">
+                                <div class="bg-brand-cream text-brand-orange p-3 rounded-xl h-11 w-11 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold uppercase tracking-wider text-slate-400">Our Address</p>
+                                    <p class="text-sm font-semibold text-brand-navy mt-1">Sector 22, Rohini, New Delhi - 110086 (Near Lakhi Ram Park / Maharaja Agrasen Chowk)</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4">
+                                <div class="bg-brand-cream text-brand-orange p-3 rounded-xl h-11 w-11 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold uppercase tracking-wider text-slate-400">Principal's Desk</p>
+                                    <p class="text-sm font-semibold text-brand-navy mt-1">principal@magsrohini.edu.in</p>
+                                    <p class="text-xs text-slate-500">For direct educational and curriculum queries.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4">
+                                <div class="bg-brand-cream text-brand-orange p-3 rounded-xl h-11 w-11 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-id-card"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold uppercase tracking-wider text-slate-400">Registrar &amp; Admissions Office</p>
+                                    <p class="text-sm font-semibold text-brand-navy mt-1">admissions@magsrohini.edu.in</p>
+                                    <p class="text-xs text-slate-500">Phone: +91-8448186947</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-md">
+                        <h4 class="font-bold text-brand-navy text-lg border-b border-slate-100 pb-3 mb-4 flex items-center gap-2">
+                            <i class="fa-solid fa-clock text-brand-orange"></i> Visitor Timings
+                        </h4>
+                        <div class="space-y-3 text-sm text-slate-600">
+                            <div class="flex justify-between border-b border-slate-50 pb-1.5">
+                                <span>Parents visiting hour with Teacher:</span>
+                                <span class="font-semibold text-slate-800">08:00 AM - 09:30 AM</span>
+                            </div>
+                            <div class="flex justify-between border-b border-slate-50 pb-1.5">
+                                <span>Administrative desk timing:</span>
+                                <span class="font-semibold text-slate-800">08:00 AM - 02:30 PM</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>School operational timing:</span>
+                                <span class="font-semibold text-slate-800">07:50 AM - 02:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live Embed / Map Location View -->
+                <div class="lg:col-span-7 bg-white p-4 rounded-2xl border border-slate-100 shadow-xl">
+                    <h4 class="font-bold text-brand-navy text-lg mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-map-location-dot text-brand-orange"></i> Interactive Location Map
+                    </h4>
+                    <!-- Map Frame -->
+                    <div class="relative w-full h-[350px] bg-slate-100 rounded-xl overflow-hidden border border-slate-200">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3498.411696515814!2d77.07005117621453!3d28.737145775608552!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d014bcfffffff%3A0xc3fa53cfd1f85cf7!2sMaharaja%20Agrasen%20Global%20School!5e0!3m2!1sen!2sin!4v1718000000000!5m2!1sen!2sin" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="MAGS Rohini Location Map">
+                        </iframe>
+                    </div>
+                    <p class="text-xs text-slate-400 mt-3 text-center"><i class="fa-solid fa-info-circle mr-1"></i> Located near Maharaja Agrasen Chowk, Sector-22, Rohini, New Delhi - 110086</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="bg-brand-navy text-white pt-16 pb-8 border-t-4 border-brand-orange relative overflow-hidden">
+    <!-- Back shapes -->
+    <div class="absolute right-0 bottom-0 opacity-5 pointer-events-none translate-x-20 translate-y-20">
+        <i class="fa-solid fa-shield-halved text-[400px]"></i>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 md:px-8 relative z-10 grid grid-cols-1 md:grid-cols-4 gap-12 pb-12 border-b border-blue-900">
+        <!-- School identity with logo -->
+        <div>
+            <div class="flex items-center gap-3">
+                <img src="image_97853d.jpg" alt="MAGS Logo" class="h-14 w-auto bg-white p-1 rounded" onerror="this.onerror=null; this.src='https://placehold.co/400x160/ffffff/0b2545?text=MAGS+Logo'">
+                <div class="flex flex-col">
+                    <span class="font-extrabold text-sm leading-tight tracking-wider">MAHARAJA AGRASEN</span>
+                    <span class="font-bold text-xs text-brand-orange tracking-widest uppercase">GLOBAL SCHOOL</span>
+                </div>
+            </div>
+            <p class="text-xs text-slate-300 mt-4 leading-relaxed">
+                Aiming to bring global wisdom to traditional roots. Appa Deepo Bhava (अप्प दीपो भव:)—Be your own light. Founded in 2018 under MATES.
+            </p>
+            <div class="flex gap-3 text-slate-300 mt-6 text-sm">
+                <a href="#" class="h-8 w-8 rounded bg-blue-950 flex items-center justify-center hover:bg-brand-orange hover:text-white transition"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="h-8 w-8 rounded bg-blue-950 flex items-center justify-center hover:bg-brand-orange hover:text-white transition"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" class="h-8 w-8 rounded bg-blue-950 flex items-center justify-center hover:bg-brand-orange hover:text-white transition"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="h-8 w-8 rounded bg-blue-950 flex items-center justify-center hover:bg-brand-orange hover:text-white transition"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+
+        <!-- Quick navigation links -->
+        <div>
+            <h4 class="font-bold text-sm tracking-widest text-brand-orange uppercase mb-4">Explore Links</h4>
+            <ul class="space-y-2 text-xs text-slate-300">
+                <li><a href="#home" onclick="showSection('home')" class="hover:text-brand-orange transition"><i class="fa-solid fa-chevron-right text-[9px] mr-1"></i> Home Desk</a></li>
+                <li><a href="#about" onclick="showSection('about')" class="hover:text-brand-orange transition"><i class="fa-solid fa-chevron-right text-[9px] mr-1"></i> About MAGS Ethos</a></li>
+                <li><a href="#mates" onclick="showSection('mates')" class="hover:text-brand-orange transition"><i class="fa-solid fa-chevron-right text-[9px] mr-1"></i> MATES Sponsoring Trust</a></li>
+                <li><a href="#leadership" onclick="showSection('leadership')" class="hover:text-brand-orange transition"><i class="fa-solid fa-chevron-right text-[9px] mr-1"></i> Leadership Council</a></li>
+                <li><a href="#academics" onclick="showSection('academics')" class="hover:text-brand-orange transition"><i class="fa-solid fa-chevron-right text-[9px] mr-1"></i> Course Curriculum</a></li>
+                <li><a href="#admissions" onclick="showSection('admissions')" class="hover:text-brand-orange transition"><i class="fa-solid fa-chevron-right text-[9px] mr-1"></i> Admission Inquiries</a></li>
+            </ul>
+        </div>
+
+        <!-- Sister campuses of MATES -->
+        <div>
+            <h4 class="font-bold text-sm tracking-widest text-brand-orange uppercase mb-4">MATES Academies</h4>
+            <ul class="space-y-2 text-xs text-slate-300">
+                <li><a href="https://mait.ac.in" target="_blank" class="hover:text-brand-orange transition"><i class="fa-solid fa-up-right-from-square text-[9px] mr-1"></i> Maharaja Agrasen Inst. of Tech. (MAIT)</a></li>
+                <li><a href="https://maims.ac.in" target="_blank" class="hover:text-brand-orange transition"><i class="fa-solid fa-up-right-from-square text-[9px] mr-1"></i> Maharaja Agrasen Inst. of Mgmt. (MAIMS)</a></li>
+                <li><a href="https://mau.ac.in" target="_blank" class="hover:text-brand-orange transition"><i class="fa-solid fa-up-right-from-square text-[9px] mr-1"></i> Maharaja Agrasen University (MAU H.P.)</a></li>
+                <li><a href="#" class="hover:text-brand-orange transition"><i class="fa-solid fa-up-right-from-square text-[9px] mr-1"></i> Maharaja Agrasen Business School</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact support details -->
+        <div>
+            <h4 class="font-bold text-sm tracking-widest text-brand-orange uppercase mb-4">Campus Info</h4>
+            <div class="space-y-4 text-xs text-slate-300">
+                <div class="flex gap-2">
+                    <i class="fa-solid fa-map-marker text-brand-orange mt-0.5 shrink-0"></i>
+                    <span>Sector 22, Rohini, New Delhi - 110086</span>
+                </div>
+                <div class="flex gap-2">
+                    <i class="fa-solid fa-phone text-brand-orange mt-0.5 shrink-0"></i>
+                    <span>+91-8448186947, 8448186950</span>
+                </div>
+                <div class="flex gap-2">
+                    <i class="fa-solid fa-envelope text-brand-orange mt-0.5 shrink-0"></i>
+                    <span>info@magsrohini.edu.in</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Copyright and developer information -->
+    <div class="max-w-7xl mx-auto px-4 md:px-8 pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-400 gap-4">
+        <span>© 1999-2026 Maharaja Agrasen Technical Education Society (MATES) &amp; MAGS. All Rights Reserved.</span>
+        <div class="flex gap-4">
+            <a href="#" class="hover:text-white transition">Privacy Policy</a>
+            <span>|</span>
+            <a href="#" class="hover:text-white transition">Terms &amp; Conditions</a>
+        </div>
+    </div>
+</footer>
+
+
+<!-- JAVASCRIPT LOGIC -->
+<script>
+    // Navigation / Dynamic SPA Display State Management
+    function showSection(sectionId) {
+        // Hide all blocks
+        const sections = document.querySelectorAll('.spa-section');
+        sections.forEach(sec => sec.classList.add('hidden'));
+        
+        // Show active block
+        const target = document.getElementById('sec-' + sectionId);
+        if (target) {
+            target.classList.remove('hidden');
+        }
+
+        // Toggle nav-link highlights
+        const navLinks = document.querySelectorAll('.nav-link');
+        navLinks.forEach(link => {
+            link.classList.remove('active-nav');
+        });
+        
+        const activeLink = document.getElementById('nav-' + sectionId);
+        if (activeLink) {
+            activeLink.classList.add('active-nav');
+        }
+
+        // Smooth scroll to header/top
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Toggle Mobile Drawer Menu
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const closeDrawerBtn = document.getElementById('close-drawer-btn');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+
+    function toggleDrawer(isOpen) {
+        if (isOpen) {
+            mobileDrawer.classList.remove('hidden');
+        } else {
+            mobileDrawer.classList.add('hidden');
+        }
+    }
+
+    mobileMenuBtn.addEventListener('click', () => toggleDrawer(true));
+    closeDrawerBtn.addEventListener('click', () => toggleDrawer(false));
+    mobileDrawer.addEventListener('click', (e) => {
+        if (e.target === mobileDrawer) toggleDrawer(false);
+    });
+
+    // Hero Carousel Functionality
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide-item');
+    const dots = document.querySelectorAll('.slide-dot');
+
+    function updateCarousel() {
+        slides.forEach((slide, idx) => {
+            if (idx === currentSlide) {
+                slide.classList.remove('opacity-0');
+                slide.classList.add('opacity-100');
+                slide.style.zIndex = '10';
+            } else {
+                slide.classList.remove('opacity-100');
+                slide.classList.add('opacity-0');
+                slide.style.zIndex = '0';
+            }
+        });
+
+        dots.forEach((dot, idx) => {
+            if (idx === currentSlide) {
+                dot.classList.add('active-dot');
+                dot.classList.remove('bg-white/50');
+                dot.classList.add('bg-white');
+            } else {
+                dot.classList.remove('active-dot');
+                dot.classList.add('bg-white/50');
+                dot.classList.remove('bg-white');
+            }
+        });
+    }
+
+    function nextSlide() {
+        currentSlide = (currentSlide + 1) % slides.length;
+        updateCarousel();
+    }
+
+    function prevSlide() {
+        currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+        updateCarousel();
+    }
+
+    function setSlide(index) {
+        currentSlide = index;
+        updateCarousel();
+    }
+
+    // Auto rotate slides every 6 seconds
+    let slideTimer = setInterval(nextSlide, 6000);
+
+    // Reset slide timer on user actions
+    function resetSlideTimer() {
+        clearInterval(slideTimer);
+        slideTimer = setInterval(nextSlide, 6000);
+    }
+
+    // Academics Tab Controller
+    function setActiveAcademicTab(tabId) {
+        // Toggle tab highlights
+        const buttons = document.querySelectorAll('.academic-tab-btn');
+        buttons.forEach(btn => {
+            btn.classList.remove('active-academic-tab');
+        });
+        document.getElementById('tab-btn-' + tabId).classList.add('active-academic-tab');
+
+        // Toggle content block
+        const contents = document.querySelectorAll('.academic-tab-content');
+        contents.forEach(content => {
+            content.classList.add('hidden');
+        });
+        document.getElementById('tab-content-' + tabId).classList.remove('hidden');
+    }
+
+    // Handle Preliminary Inquiry Submit
+    function handleInquirySubmit(event) {
+        event.preventDefault();
+
+        // Collect parameters to mock submission
+        const parentName = document.getElementById('parent-name').value;
+        const parentPhone = document.getElementById('parent-phone').value;
+        const childName = document.getElementById('child-name').value;
+        const grade = document.getElementById('grade-apply').value;
+
+        // Generate random registration token
+        const randomToken = "MAGS-" + Math.floor(10000 + Math.random() * 90000);
+        document.getElementById('application-token').textContent = randomToken;
+
+        // Hide form and display success box
+        document.getElementById('admission-inquiry-form').classList.add('hidden');
+        document.getElementById('form-success-box').classList.remove('hidden');
+    }
+
+    function resetInquiryForm() {
+        // Reset inputs
+        document.getElementById('admission-inquiry-form').reset();
+        
+        // Toggle display visibility
+        document.getElementById('admission-inquiry-form').classList.remove('hidden');
+        document.getElementById('form-success-box').classList.add('hidden');
+    }
+
+    // Mock download action for prospectus
+    function triggerDownloadMock() {
+        // Beautiful notification feedback without alert()
+        const notifyBox = document.createElement('div');
+        notifyBox.className = "fixed bottom-5 right-5 z-50 bg-brand-navy border-l-4 border-brand-orange text-white px-6 py-4 rounded-xl shadow-2xl flex items-center gap-3 animate-bounce";
+        notifyBox.innerHTML = `
+            <i class="fa-solid fa-file-pdf text-xl text-brand-orange"></i>
+            <div>
+                <p class="font-bold text-xs">Downloading Started!</p>
+                <p class="text-[10px] text-slate-300">MAGS_Prospectus_2026-27.pdf is loading.</p>
+            </div>
+        `;
+        document.body.appendChild(notifyBox);
+
+        // Remove notice after 4 seconds
+        setTimeout(() => {
+            notifyBox.remove();
+        }, 4000);
+    }
+
+    // Startup routing validation from hash tags
+    window.onload = function() {
+        const currentHash = window.location.hash.replace('#', '');
+        if (currentHash && ['home', 'about', 'mates', 'leadership', 'academics', 'admissions', 'contact'].includes(currentHash)) {
+            showSection(currentHash);
+        } else {
+            showSection('home');
+        }
+    }
+</script>
+
+</body>
+</html>
